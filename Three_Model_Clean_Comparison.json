@@ -1,0 +1,32 @@
+[
+    {
+        "Model":"ImageNet DenseNet121",
+        "Threshold":0.2008645386,
+        "Accuracy":0.9146537842,
+        "Precision":0.8830275229,
+        "Recall":0.9948320413,
+        "F1-score":0.9356014581,
+        "ROC-AUC":0.9891782062,
+        "Test Images":621
+    },
+    {
+        "Model":"Medical DenseNet121 Zero-shot",
+        "Threshold":0.5065540671,
+        "Accuracy":0.6038647343,
+        "Precision":0.7974683544,
+        "Recall":0.488372093,
+        "F1-score":0.6057692308,
+        "ROC-AUC":0.7144371563,
+        "Test Images":621
+    },
+    {
+        "Model":"Medical DenseNet121 Fine-tuned",
+        "Threshold":0.6211951971,
+        "Accuracy":0.9404186795,
+        "Precision":0.9331683168,
+        "Recall":0.9741602067,
+        "F1-score":0.9532237674,
+        "ROC-AUC":0.9801894918,
+        "Test Images":621
+    }
+]
